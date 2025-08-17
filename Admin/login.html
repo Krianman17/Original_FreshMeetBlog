@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - FreshMeet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../CSS_Files/style.css">
+    <script src="../JS_Files/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>FreshMeet</h1>
+        <nav>
+            <ul>
+                <li><a href="../HTML_Files/index.html"><i class="fas fa-home"></i> Back to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="login-container">
+        <div class="login-header">
+            <i class="fas fa-user-lock"></i>
+            <h2>Admin Login</h2>
+        </div>
+        <form id="login-form">
+            <div class="form-group">
+                <label for="username"><i class="fas fa-user"></i></label>
+                <input type="text" id="username" placeholder="Username" required>
+            </div>
+            <div class="form-group">
+                <label for="password"><i class="fas fa-lock"></i></label>
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+            <button type="submit">Login <i class="fas fa-sign-in-alt"></i></button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 FreshMeet | Developed by TechMatic</p>
+    </footer>
+</body>
+</html>

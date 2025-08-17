@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMeet Blog</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/images/FreshMeet_Logo.PNG">
+    <link rel="shortcut icon" type="image/png" href="/images/FreshMeet_Logo.PNG">
+    <link rel="apple-touch-icon" href="/images/FreshMeet_Logo.PNG">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/CSS_Files/style.css">
+    <script src="/JS_Files/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo-wrapper">
+                <img src="/images/FreshMeet_Logo.PNG" alt="FreshMeet Logo" class="header-logo" id="headerLogo">
+            </div>
+            <h1>FreshMeet</h1>
+        </div>
+        <nav>
+            <ul>
+               <li><a href="/HTML_Files/index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+               <li><a href="/HTML_Files/About.html" class="nav-link"><i class="fas fa-info-circle"></i> About Us</a></li>
+               <li><a href="/HTML_Files/Contacts.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero-section">
+            <h2>Welcome to FreshMeet Blog</h2>
+            <p>Get the latest updates and news from FreshMeet</p>
+        </section>
+        
+        <section class="posts-container" id="posts-container">
+            <!-- Blog posts will be dynamically loaded here -->
+            <article class="post">
+                
+                <div class="post-image">
+                    <img src="/images/FreshMeet_Logo.PNG" alt="FreshMeet Logo">
+                </div>
+                <h3>FreshMeet</h3>
+                <div class="post-content">
+                    <p>🌾 Welcome to FreshMeet, FreshMeet is a multi-user agricultural marketplace app designed to bridge the gap between farmers, store owners, and consumers. We developed this platform to simplify and modernize the way agricultural products are traded, by enabling direct negotiation, real-time chat, and geolocation mapping — all in one mobile-friendly solution.</p>
+                    
+                    <p>The idea came from recognizing the need for a more transparent, accessible, and cost-efficient supply chain. Farmers often struggle with middlemen taking large cuts, while store owners and consumers seek fresher, local produce at fair prices. With FreshMeet, we aim to empower local producers, improve market access, and foster better connections across the agricultural community.</p>
+                    
+                    <p>Available soon on the Google Play Store, FreshMeet is not just an app — it's a step forward in transforming the agricultural trade through innovation and collaboration.</p>
+                </div>
+                <p class="post-date">Posted on: 2025-04-30 -Admin</p>
+            </article>
+            
+            <article class="post">
+                
+                <div class="post-image">
+                    <img src="/images/istockphoto-1454741303-612x612.jpg" alt="Agricultural marketplace">
+                </div>
+                <h3>From Problem to Purpose: The Story of FreshMeet</h3>
+                <div class="post-content">
+                    <p>✅ <strong>What is our goal or objective?</strong></p>
+                    <p>Our primary goal is to develop a mobile application—FreshMeet—that facilitates efficient, transparent, and location-based negotiations among farmers, store owners, and consumers. The system aims to eliminate unnecessary intermediaries, enhance communication, and improve supply chain efficiency in the agricultural sector through real-time chat, geolocation, and user role classification.</p>
+                    
+                    <p>❓ <strong>Who are the target market?</strong></p>
+                    <p>The primary target market of FreshMeet includes:</p>
+                    <ul>
+                        <li>Farmers and Suppliers who want to directly connect with store owners to offer their agricultural products without relying on middlemen.</li>
+                        <li>Storeowners who seek to source fresh, locally grown produce directly from nearby farms to ensure quality, reduce costs, and meet demand efficiently.</li>
+                        <li>Consumers who prefer purchasing fresh, local products and want more transparency and fairness in pricing.</li>
+                    </ul>
+                    
+                    <p>❗ <strong>What is the problem we want to solve?</strong></p>
+                    <p>We aim to address the lack of direct communication and inefficient negotiation processes within the agricultural supply chain. Farmers struggle to find direct buyers, store owners rely heavily on intermediaries, and consumers often lack access to fresh, locally sourced produce. These issues result in higher prices, limited product availability, and reduced income for producers.</p>
+                    
+                    <p>💡 <strong>Why does such application matter?</strong></p>
+                    <p>This application matters because it empowers local farmers, helps storeowners reduce procurement costs, and gives consumers better access to fresh, affordable products. By creating a transparent, location-based digital negotiation platform, FreshMeet promotes fair trade, supports local agriculture, and serves as a stepping stone toward modernizing farming practices using technology. It also offers a valuable reference for future developers and researchers.</p>
+                    
+                    <p>🔚 <strong>Conclusion: A project with purpose</strong></p>
+                    <p>FreshMeet is more than just a tech solution—it's a platform with purpose. It bridges the communication gap between key players in the agricultural supply chain, encourages sustainable trade practices, and uplifts local economies. By harnessing the power of real-time negotiation and location-based services, this project contributes to a smarter, more connected, and equitable agricultural future.</p>
+                </div>
+                <p class="post-date">Posted on: 2025-04-30 -Admin</p>
+            </article>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 FreshMeet | Developed by TechMatic</p>
+    </footer>
+    
+    <!-- Modal for post images -->
+    <div id="imageModal" class="image-modal">
+        <img class="modal-image" id="zoomedImage" src="" alt="Zoomed image">
+    </div>
+</body>
+</html>

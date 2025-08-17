@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Post - FreshMeet</title>
+    <link rel="stylesheet" href="../CSS_Files/style.css">
+    <script src="../JS_Files/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Create New Post</h1>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="create-post.html" class="nav-link">Create Post</a></li>
+                 <li><a href="../HTML_Files/index.html" id="logout" >Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="create-post">
+        <form id="post-form">
+            <input type="text" id="post-title" placeholder="Post Title" required>
+            <textarea id="post-content" placeholder="Write something..." required></textarea>
+            <input type="file" id="post-image" accept="image/*">
+            <button type="submit">Publish</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 FreshMeet | Developed by TechMatic</p>
+    </footer>
+</body>
+</html>

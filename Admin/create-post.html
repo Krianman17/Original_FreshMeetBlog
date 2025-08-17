@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Post - FreshMeet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../CSS_Files/style.css">
+    <script src="../JS_Files/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Create New Post</h1>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html" class="nav-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="create-post.html" class="nav-link active"><i class="fas fa-pen-to-square"></i> Create Post</a></li>
+                <li><a href="../HTML_Files/index.html" id="logout"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="create-post">
+            <h2><i class="fas fa-feather-alt"></i> Create New Blog Post</h2>
+            <p class="form-description">Share your thoughts with the world</p>
+            
+            <form id="post-form">
+                <div class="form-group">
+                    <label for="post-title"><i class="fas fa-heading"></i> Post Title</label>
+                    <input type="text" id="post-title" placeholder="Enter an engaging title..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="post-content"><i class="fas fa-paragraph"></i> Post Content</label>
+                    <textarea id="post-content" placeholder="Write your post content here..." required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="post-image"><i class="fas fa-image"></i> Featured Image</label>
+                    <div class="file-input-wrapper">
+                        <input type="file" id="post-image" accept="image/*">
+                        <div id="image-preview-container"></div>
+                    </div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="secondary-btn" onclick="window.location.href='dashboard.html'">Cancel</button>
+                    <button type="submit" class="primary-btn"><i class="fas fa-paper-plane"></i> Publish Post</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 FreshMeet | Developed by TechMatic</p>
+    </footer>
+</body>
+</html>

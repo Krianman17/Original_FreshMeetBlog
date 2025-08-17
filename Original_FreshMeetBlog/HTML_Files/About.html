@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FreshMeet</title>
+    <link rel="stylesheet" href="../CSS_Files/style.css">
+    <script src="../JS_Files/script.js" defer></script>
+    <style>
+    .team-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+        padding: 2rem;
+    }
+    .team-member {
+        text-align: center;
+        max-width: 180px;
+    }
+    .team-member img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #ccc;
+    }
+    .team-member h3 {
+        margin-top: 0.5rem;
+        font-size: 1.1rem;
+    }
+    .team-member p {
+        font-size: 0.9rem;
+        color: #555;
+    }
+</style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>FreshMeet</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="About.html" class="nav-link">About Us</a></li>
+                <li><a href="Contacts.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>About TechMatic</h2>
+        <p>FreshMeet is proudly developed by <strong>TechMatic</strong>,</p>
+        <p>A group of dedicated BS in Information Technology students from</p>
+        <p>Assumption College of Davao, located at J.P Cabaguio Ave., Davao City.</p>
+    </section>
+
+    <!-- Developer Faces Section -->
+    <section class="team-container">
+        <div class="team-member">
+            <img src="../images/ChristianM.jpg" alt="Christian Paul T.Manota">
+            <h3>Christian Paul T.Manota</h3>
+            <p>Main Programmer</p>
+        </div>
+        <div class="team-member">
+            <img src="../images/FrancisM.jpg" alt="Francis Dominic P.Manibad">
+            <h3>Francis Dominic P.Manibad</h3>
+            <p>Assist. Programmer & Technical Writter</p>
+        </div>
+        <div class="team-member">
+            <img src="../images/BasilF.jpg" alt="Basil Mohsin E.Fulgencio">
+            <h3>Basil Mohsin E.Fulgencio</h3>
+            <p>System Analyst</p>
+        </div>
+        <!-- Add more team members as needed -->
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 FreshMeet | Developed by TechMatic</p>
+    </footer>
+</body>
+</html>
